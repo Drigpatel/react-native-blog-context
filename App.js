@@ -1,26 +1,26 @@
-import React from 'react';
-import { NavigationContainer } from '@react-navigation/native';
-import { createStackNavigator } from '@react-navigation/stack';
-import IndexScreen from './src/screens/IndexScreen';
-import { Provider } from './src/context/BlogContext';
-import AnotherScreen from './src/screens/AnotherScreen'; // Another screen is redirected to the Blog app
-import { StatusBar } from 'expo-status-bar';
-
-const Stack = createStackNavigator();
-
-export default function App() {
-  return (
-    <Provider>
-      <NavigationContainer initialRouteName='Index'>
-        <Stack.Navigator
-          screenOptions={{
-            headerShown: false,
-          }}
-        >
-          <Stack.Screen name='Index' component={IndexScreen} />
-          <Stack.Screen name='Another' component={AnotherScreen} />
-        </Stack.Navigator>
-      </NavigationContainer>
-    </Provider>
-  );
+{
+  "expo": {
+    "name": "blogapp",
+    "slug": "blogapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
 }
